@@ -1,0 +1,193 @@
+{
+  "ResultsByTime": [
+    {
+      "TimePeriod": {
+        "Start": "2026-09-01",
+        "End": ""
+      },
+      "Groups": [
+        {
+          "Keys": [
+            "AWSDataTransfer"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "34.20",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "AmazonCloudWatch"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "12.00",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "AmazonEC2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "1835.61",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "AmazonRDS"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "123.12",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "AmazonS3"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "44.85",
+              "Unit": "USD"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "TimePeriod": {
+        "Start": "2026-10-01",
+        "End": ""
+      },
+      "Groups": [
+        {
+          "Keys": [
+            "AWSDataTransfer"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "36.45",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "AmazonCloudWatch"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "12.00",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "AmazonEC2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "1842.07",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "AmazonRDS"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "127.22",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "AmazonS3"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "45.77",
+              "Unit": "USD"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "TimePeriod": {
+        "Start": "2026-11-01",
+        "End": ""
+      },
+      "Groups": [
+        {
+          "Keys": [
+            "AWSDataTransfer"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "38.70",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "AmazonCloudWatch"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "12.00",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "AmazonEC2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "1780.03",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "AmazonRDS"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "123.12",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "AmazonS3"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "46.69",
+              "Unit": "USD"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

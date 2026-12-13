@@ -1,0 +1,235 @@
+{
+  "records": [
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "i-0a1b2c3d4e5f60001",
+      "usage_type": "BoxUsage:m5.xlarge",
+      "usage_quantity": 720.0,
+      "cost": 138.24,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "i-0a1b2c3d4e5f60002",
+      "usage_type": "BoxUsage:m5.large",
+      "usage_quantity": 720.0,
+      "cost": 69.12,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "i-0a1b2c3d4e5f60003",
+      "usage_type": "BoxUsage:r5.4xlarge",
+      "usage_quantity": 720.0,
+      "cost": 725.76,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-west-2",
+      "resource_id": "i-0a1b2c3d4e5f60004",
+      "usage_type": "USW2-BoxUsage:m5.2xlarge",
+      "usage_quantity": 720.0,
+      "cost": 276.48,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "i-0a1b2c3d4e5f60005",
+      "usage_type": "BoxUsage:c5.xlarge",
+      "usage_quantity": 720.0,
+      "cost": 122.4,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "i-0a1b2c3d4e5f60006",
+      "usage_type": "BoxUsage:t3.medium",
+      "usage_quantity": 104.0,
+      "cost": 4.3264,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "eu-west-1",
+      "resource_id": "i-0a1b2c3d4e5f60008",
+      "usage_type": "EU-BoxUsage:t3.large",
+      "usage_quantity": 720.0,
+      "cost": 59.904,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "vol-0a1b2c3d4e5f60001",
+      "usage_type": "EBS:VolumeUsage.gp3",
+      "usage_quantity": 100.0,
+      "cost": 8.0,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "vol-0a1b2c3d4e5f60002",
+      "usage_type": "EBS:VolumeUsage.gp2",
+      "usage_quantity": 500.0,
+      "cost": 50.0,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "arn:aws:ec2:us-east-1:123456789012:volume/vol-0a1b2c3d4e5f60003",
+      "usage_type": "EBS:VolumeUsage.io1",
+      "usage_quantity": 200.0,
+      "cost": 25.0,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "arn:aws:ec2:us-east-1:123456789012:volume/vol-0a1b2c3d4e5f60003",
+      "usage_type": "EBS:VolumeP-IOPS.piops",
+      "usage_quantity": 3000.0,
+      "cost": 195.0,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "vol-0a1b2c3d4e5f60004",
+      "usage_type": "EBS:VolumeUsage.gp3",
+      "usage_quantity": 50.0,
+      "cost": 4.0,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "vol-0a1b2c3d4e5f60005",
+      "usage_type": "EBS:VolumeUsage.gp3",
+      "usage_quantity": 80.0,
+      "cost": 6.4,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "vol-0a1b2c3d4e5f60006",
+      "usage_type": "EBS:VolumeUsage.gp3",
+      "usage_quantity": 500.0,
+      "cost": 40.0,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-west-2",
+      "resource_id": "vol-0a1b2c3d4e5f60007",
+      "usage_type": "USW2-EBS:VolumeUsage.gp3",
+      "usage_quantity": 100.0,
+      "cost": 8.0,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "vol-0a1b2c3d4e5f60008",
+      "usage_type": "EBS:VolumeUsage.gp3",
+      "usage_quantity": 30.0,
+      "cost": 2.4,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonEC2",
+      "region": "us-east-1",
+      "resource_id": "vol-0a1b2c3d4e5f60009",
+      "usage_type": "EBS:VolumeUsage.st1",
+      "usage_quantity": 1000.0,
+      "cost": 45.0,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonRDS",
+      "region": "us-east-1",
+      "resource_id": "arn:aws:rds:us-east-1:123456789012:db:orders-db",
+      "usage_type": "InstanceUsage:db.m5.large",
+      "usage_quantity": 720.0,
+      "cost": 123.12,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonS3",
+      "region": "us-east-1",
+      "resource_id": "cosopt-demo-app-logs",
+      "usage_type": "TimedStorage-ByteHrs",
+      "usage_quantity": 2030.0,
+      "cost": 46.69,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AWSDataTransfer",
+      "region": "us-east-1",
+      "resource_id": "",
+      "usage_type": "DataTransfer-Out-Bytes",
+      "usage_quantity": 430.0,
+      "cost": 38.7,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    },
+    {
+      "account_id": "123456789012",
+      "service": "AmazonCloudWatch",
+      "region": "us-east-1",
+      "resource_id": "",
+      "usage_type": "CW:MetricMonitorUsage",
+      "usage_quantity": 40.0,
+      "cost": 12.0,
+      "currency": "USD",
+      "billing_period": "2026-11"
+    }
+  ]
+}

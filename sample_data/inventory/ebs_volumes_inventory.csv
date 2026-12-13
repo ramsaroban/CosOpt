@@ -1,0 +1,9 @@
+volume_id,availability_zone,state,volume_type,size_gb,attached_instance_id,created_at,last_snapshot_date,snapshot_count,tags
+vol-0a1b2c3d4e5f60001,us-east-1a,in-use,gp3,100,i-0a1b2c3d4e5f60001,2025-01-12,,,Owner=web-team
+vol-0a1b2c3d4e5f60002,us-east-1b,available,gp2,500,,2025-02-14,2026-06-30,4,Owner=data-eng;Project=legacy-etl
+vol-0a1b2c3d4e5f60003,us-east-1c,available,io1,200,,2025-08-03,,,
+vol-0a1b2c3d4e5f60004,us-east-1a,,gp3,50,,2025-10-01,,,Owner=unknown
+vol-0a1b2c3d4e5f60006,us-east-1a,in-use,gp3,500,i-0a1b2c3d4e5f60003,2024-11-20,2026-11-28,30,Owner=analytics
+vol-0a1b2c3d4e5f60007,us-west-2a,in-use,gp3,100,i-0a1b2c3d4e5f60004,2025-04-02,,,Owner=platform
+vol-0a1b2c3d4e5f60008,us-east-1a,in-use,gp3,30,i-0a1b2c3d4e5f60007,2025-02-01,,,Owner=jdoe
+vol-0a1b2c3d4e5f60009,us-east-1b,available,st1,1000,,2024-03-10,2026-11-01,12,Owner=compliance;DoNotDelete=true
